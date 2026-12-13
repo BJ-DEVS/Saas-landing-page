@@ -59,8 +59,8 @@ export default function Navbar() {
   onClick={() => setActive(0)}
   className="pointer-events-auto flex h-[55px] items-center gap-2 justify-self-start"
 >
-    <Logo/>
-  <span className="text-lg font-bold text-ink">{BRAND}</span>
+    <Logo  name={BRAND}/>
+
 </a>
 
       {/* CENTER: mobile par screen ke neeche, desktop par beech mein */}
