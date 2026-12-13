@@ -12,15 +12,25 @@
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+@theme {
+  --color-ink: #14202e;
+  --color-muted: #4b5c69;
+  --color-primary: #4d52d4;
+  --color-accent: #defb74;
+  --color-skyblue: #6eb3f4;
+  --color-mist: #ebf6ff;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
+}
+html { scroll-behavior: smooth; }
+
+
+.hero-bg {
+  background:
+    radial-gradient(ellipse 50% 80% at 78% 8%, #6eb3f4 0%, #82c0f6 30%, rgba(130, 192, 246, 0) 100%),
+    linear-gradient(180deg, #bfdffc 0%, #dcedfd 30%, #e8f5fe 60%, #ebf6ff 100%);
 }
