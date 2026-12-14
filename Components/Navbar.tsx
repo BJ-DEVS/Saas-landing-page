@@ -22,7 +22,7 @@ const CURVE =
 
 // Teeno hisson ka same dark style
 const PILL =
-  "pointer-events-auto h-[55px] rounded-full bg-[#1b1b1e] shadow-2xl shadow-black/40 ring-1 ring-white/10";
+  "pointer-events-auto h-[55px] bg-transparent";
 
 export default function Navbar() {
   const [active, setActive] = useState(0);
@@ -103,14 +103,14 @@ export default function Navbar() {
               return (
                 // icons ke darmiyan gap yahan se kam/zyada hota hai
                 <li key={id} className="w-[60px] sm:w-[68px]">
-                  <a
+                 <a
                     href={`#${id}`}
                     onClick={() => setActive(index)}
                     aria-current={isActive ? "location" : undefined}
-                    className={`flex h-full flex-col items-center justify-center rounded-2xl outline-offset-[-6px] transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-white ${
-                      isActive ? "text-white" : "text-zinc-400 hover:text-white"
+                    className={`flex h-full flex-col items-center justify-center rounded-2xl outline-offset-[-6px] transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-neutral-900 ${
+                      isActive ? "text-neutral-900" : "text-neutral-600 hover:text-neutral-900"
                     }`}
-                  >
+                     >
                     <span className="relative">
                       <Icon
                         className={`h-5 w-5 transition-transform duration-300 ${
