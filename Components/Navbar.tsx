@@ -22,7 +22,7 @@ const CURVE =
 
 // Teeno hisson ka same dark style
 const PILL =
-  "pointer-events-auto h-[55px] bg-transparent";
+  "pointer-events-auto h-[55px]";
 
 export default function Navbar() {
   const [active, setActive] = useState(0);
@@ -66,7 +66,7 @@ export default function Navbar() {
       {/* CENTER: mobile par screen ke neeche, desktop par beech mein */}
       <nav
         aria-label="Main"
-        className={`${PILL} fixed bottom-4 left-1/2 flex -translate-x-1/2 overflow-hidden px-2 sm:px-4 md:static md:translate-x-0`}
+        className={`${PILL} fixed bottom-4 left-1/2 flex -translate-x-1/2 overflow-hidden rounded-full bg-white/80 px-2 shadow-lg shadow-black/10 ring-1 ring-black/5 backdrop-blur-md sm:px-4 md:static md:translate-x-0 md:rounded-none md:bg-transparent md:shadow-none md:ring-0 md:backdrop-blur-none`}
       >
         <div className="relative">
           {/* Sliding curve */}
@@ -139,7 +139,7 @@ export default function Navbar() {
         <div className="justify-self-end">
       <Link
         href="/contact"
-        className="group inline-flex h-12 items-center gap-3 rounded-full bg-[#b9ea24] px-6 text-sm font-semibold text-neutral-900 shadow-sm transition-all hover:brightness-105"
+        className="group inline-flex h-10 items-center gap-2 rounded-full bg-[#b9ea24] px-4 text-xs font-semibold text-neutral-900 shadow-sm transition-all hover:brightness-105 sm:h-12 sm:gap-3 sm:px-6 sm:text-sm"
       >
         <span>Get in touch</span>
         <ArrowRight className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-1" />
