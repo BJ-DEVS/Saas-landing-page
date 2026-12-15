@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Hcard from "@/Components/Hcard";
 import { ArrowRight, CirclePlay, Star } from "lucide-react";
 const BARS = [
   { h: 32, color: "from-[#74baff] via-[#a9dcfc] to-[#e1f6ff]" },
@@ -10,7 +11,7 @@ const BARS = [
 ];
 export default function Hero() {
   return (
-    <section id="home" className="hero-bg grid min-h-screen grid-cols-2 overflow-hidden px-10 pt-28 text-ink">
+    <section id="home" className="hero-bg grid min-h-screen grid-cols-2 overflow-hidden  grid-rows-[1fr_auto] px-10 pt-28 text-ink">
       {/* LEFT: text */}
       <div className="pt-12">
         <h1 className="text-6xl font-semibold leading-tight tracking-tight">
@@ -67,7 +68,7 @@ export default function Hero() {
     fill
     sizes="50vw"
     loading="eager"
-    className="origin-bottom scale-105 object-contain object-bottom"
+    className="origin-bottom  mt-12 scale-105 object-contain object-bottom"
   />
 </div>
      
@@ -85,6 +86,9 @@ export default function Hero() {
       />
     ))}
   </div>
+</div>
+      <div className="col-span-2 pb-10 pt-6">
+  <Hcard />
 </div>
     </section>
   );
