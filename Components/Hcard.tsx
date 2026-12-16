@@ -15,7 +15,7 @@ const ESTIMATE = {
 
 // Har card ka common dhancha: gol kone, glass jaisa safed background
 const SHELL =
-  "relative h-56 overflow-hidden rounded-3xl border border-white/70 p-5 shadow-lg shadow-skyblue/10 backdrop-blur-md";
+  "relative min-h-56 overflow-hidden rounded-3xl border border-white/70 p-5 shadow-lg shadow-skyblue/10 backdrop-blur-md";
 
 // Upar title + chhota text, aur right mein "+" button
 function CardHead({ title, text }: { title: string; text?: string }) {
@@ -38,7 +38,7 @@ function CardHead({ title, text }: { title: string; text?: string }) {
 
 export default function HeroCard() {
   return (
-    <div className="grid grid-cols-2 gap-4 text-ink lg:grid-cols-5">
+    <div className="grid grid-cols-1 gap-4 text-ink sm:grid-cols-2 lg:grid-cols-5">
       {/* 1: Live dashboards (neeli patti wala design) */}
       <article className={`${SHELL} bg-white/70`}>
         <CardHead title="Live dashboards" text="Every metric in one place" />
@@ -58,7 +58,7 @@ export default function HeroCard() {
       </article>
 
       {/* 3: Kaala card, beech mein */}
-      <article className={`${SHELL} flex flex-col justify-between border-ink bg-ink text-white`}>
+      <article className={`${SHELL} flex flex-col justify-between border-ink bg-ink text-white sm:col-span-2 lg:col-span-1`}>
         <span className="grid h-10 w-10 place-items-center rounded-full bg-accent text-ink">
           <Sparkles className="h-5 w-5" />
         </span>
