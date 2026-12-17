@@ -34,3 +34,14 @@ html { scroll-behavior: smooth; }
     radial-gradient(ellipse 50% 80% at 78% 8%, #6eb3f4 0%, #82c0f6 30%, rgba(130, 192, 246, 0) 100%),
     linear-gradient(180deg, #bfdffc 0%, #dcedfd 30%, #e8f5fe 60%, #ebf6ff 100%);
 }
+
+
+@theme {
+  /* ...tumhare purane colours... */
+  --animate-marquee: marquee 40s linear infinite;
+
+  @keyframes marquee {
+    from { transform: translateX(0); }
+    to   { transform: translateX(-50%); }
+  }
+}
