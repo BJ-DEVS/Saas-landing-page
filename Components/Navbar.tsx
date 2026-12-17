@@ -2,17 +2,18 @@
 
 import { useEffect, useState, type CSSProperties } from "react";
 import Link from "next/link";
-import { House, Sparkles, ListChecks, Tag, MessageCircleQuestion, LogIn, Zap } from "lucide-react";
-import { ArrowRight } from "lucide-react";
+import { House, Info, Lightbulb, Briefcase, Tag, MessageCircleQuestion, ArrowRight } from "lucide-react";
+
 import Logo from "@/Components/Logo"
 const BRAND = "NOVACORE"; // apne brand ka naam
 
 // id = page ke section ki id (e.g. <section id="features">)
-const LINKS = [
+  const LINKS = [
   { id: "home", label: "Home", Icon: House },
-  { id: "features", label: "Features", Icon: Sparkles },
-  { id: "how-it-works", label: "Steps", Icon: ListChecks },
-  { id: "pricing", label: "Pricing", Icon: Tag, badge: true }, // badge = dot
+  { id: "about", label: "About", Icon: Info },
+  { id: "solutions", label: "Solutions", Icon: Lightbulb },
+  { id: "case-studies", label: "Cases", Icon: Briefcase },
+  { id: "pricing", label: "Pricing", Icon: Tag, badge: true },
   { id: "faq", label: "FAQ", Icon: MessageCircleQuestion },
 ];
 
@@ -102,7 +103,7 @@ export default function Navbar() {
               const isActive = active === index;
               return (
                 // icons ke darmiyan gap yahan se kam/zyada hota hai
-                <li key={id} className="w-[60px] sm:w-[68px]">
+              <li key={id} className="w-[52px] sm:w-[68px] md:w-[56px] lg:w-[68px]">
                  <a
                     href={`#${id}`}
                     onClick={() => setActive(index)}

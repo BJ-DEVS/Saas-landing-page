@@ -42,9 +42,9 @@ export default function Footer() {
         <div className="grid gap-10 lg:grid-cols-[2fr_3fr] lg:gap-16">
           {/* Brand */}
           <div>
-            <Link href="/" className="inline-block">
+            <div className="flex h-9 items-center">
               <Logo name={BRAND} />
-            </Link>
+            </div>
             <p className="mt-4 max-w-sm text-sm leading-relaxed text-muted">
               We help bridge the gap between vision and execution—turning your goals into
               measurable results with cutting-edge AI, deep data insights, and tailored
@@ -60,7 +60,7 @@ export default function Footer() {
           </div>
 
           {/* Links: mobile 2 columns, tablet se 3 */}
-          <div className="grid grid-cols-2 gap-8 sm:grid-cols-3">
+          <div className="grid grid-cols-2 items-start gap-8 sm:grid-cols-3 lg:pt-2.5">
             {COLUMNS.map((column) => (
               <nav key={column.title} aria-label={column.title}>
                 <h3 className="text-[11px] font-semibold uppercase tracking-[0.2em] text-primary">
