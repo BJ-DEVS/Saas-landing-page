@@ -84,21 +84,21 @@ const SOLUTIONS = [
   },
   {
     title: "Live Dashboards",
-    text: "Turn your data into clear charts and better decisions.",
+    text: "Turn your data into clear charts,graphs  and better decisions.",
     Icon: Layers,
     tone: "bg-[#e3e1ff] text-primary",
     art: <Bars id="sol-b" />,
   },
   {
     title: "Secure Cloud",
-    text: "Scalable, encrypted storage that grows with your team.",
+    text: "Scalable, encrypted storage that grows with your team and companies.",
     Icon: Cloud,
     tone: "bg-[#d8ebff] text-[#2f7fd8]",
     art: <Wave id="sol-c" />,
   },
   {
     title: "Auto Reports",
-    text: "Weekly reports that write and send themselves.",
+    text: "Weekly reports that write and analysis to send themselves automatically on time.",
     Icon: Rocket,
     tone: "bg-[#e6f7a0] text-ink",
     art: <LimeBlob id="sol-d" />,
@@ -107,21 +107,22 @@ const SOLUTIONS = [
 
 /* ---------- Section ---------- */
 
-export default function Solution() {
+export default function Solutions() {
   return (
     // id="features": navbar ke "Features" link ka target
     <section id="features" className="scroll-mt-24 bg-white pb-16 text-ink lg:pb-24">
-      <div className="mx-auto max-w-7xl px-5 sm:px-10">
-        <div className="rounded-[2rem] bg-linear-to-br from-[#e8efff] via-[#eef4ff] to-[#f4f8ff] p-6 ring-1 ring-primary/5 sm:p-8 xl:p-10">
-          <div className="grid gap-8 xl:grid-cols-[20rem_1fr] xl:gap-10">
+      <div className="mx-auto max-w-7xl px-5 sm:px-10 lg:px-6 xl:px-10">
+        <div className="rounded-[2rem] bg-linear-to-br from-[#e8efff] via-[#eef4ff] to-[#f4f8ff] p-6 ring-1 ring-primary/5 sm:p-8 lg:p-6 xl:p-10">
+          {/* lg (1024px+) se text left aur cards right, saath saath */}
+          <div className="grid gap-8 lg:grid-cols-[16rem_1fr] lg:gap-6 xl:grid-cols-[20rem_1fr] xl:gap-10">
             {/* Left: text + button */}
-            <div className="max-w-xl xl:self-center">
+            <div className="max-w-xl lg:max-w-none lg:self-center">
               <p className="flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.2em] text-muted">
                 <span className="size-1.5 rounded-full bg-primary" aria-hidden="true" />
                 Our solutions
               </p>
 
-              <h2 className="mt-4 text-3xl font-medium leading-tight tracking-tight sm:text-4xl xl:text-[1.7rem]">
+              <h2 className="mt-4 text-3xl font-medium leading-tight tracking-tight sm:text-4xl lg:text-2xl xl:text-[1.7rem]">
                 End-to-end solutions for your next <span className="text-primary">chapter.</span>
               </h2>
 
@@ -142,11 +143,11 @@ export default function Solution() {
             </div>
 
             {/* Right: 4 cards */}
-            <div className="grid gap-4 min-[520px]:grid-cols-2 lg:grid-cols-4">
+            <div className="grid gap-4 min-[520px]:grid-cols-2 lg:grid-cols-4 lg:gap-3 xl:gap-4">
               {SOLUTIONS.map(({ title, text, Icon, tone, art }) => (
                 <article
                   key={title}
-                  className="relative flex flex-col overflow-hidden rounded-3xl bg-white/75 p-4 shadow-sm shadow-primary/5 ring-1 ring-white backdrop-blur-sm sm:p-5"
+                  className="relative flex flex-col overflow-hidden rounded-3xl bg-white/75 p-4 shadow-sm shadow-primary/5 ring-1 ring-white backdrop-blur-sm sm:p-5 lg:p-4 xl:p-5"
                 >
                   <span className={`grid size-10 place-items-center rounded-full ${tone}`}>
                     <Icon size={18} />
@@ -168,7 +169,9 @@ export default function Solution() {
 
                   {/* illustration hamesha card ke neeche, edge-to-edge */}
                   <div className="mt-auto pt-6">
-                    <div className="-mx-4 -mb-4 h-28 sm:-mx-5 sm:-mb-5">{art}</div>
+                    <div className="-mx-4 -mb-4 h-28 sm:-mx-5 sm:-mb-5 lg:-mx-4 lg:-mb-4 xl:-mx-5 xl:-mb-5">
+                      {art}
+                    </div>
                   </div>
                 </article>
               ))}
