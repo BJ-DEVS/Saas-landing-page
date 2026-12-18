@@ -5,7 +5,7 @@ import Link from "next/link";
 import { House, Info, Lightbulb, Briefcase, Tag, MessageCircleQuestion, ArrowRight } from "lucide-react";
 
 import Logo from "@/Components/Logo"
-const BRAND = "NOVACORE"; // apne brand ka naam
+const BRAND = "NOVACORE"; // brand ka naam
 
 // id = page ke section ki id (e.g. <section id="features">)
   const LINKS = [
