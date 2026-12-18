@@ -4,14 +4,10 @@ A responsive SaaS landing page built with **Next.js**, **TypeScript** and **Tail
 It is a practice project I built to revise my React fundamentals (components, props, state and hooks) after a long stretch of backend work.
 All content (brand name, numbers, company names, photos) is placeholder.
 
-**Live demo:** <!-- paste your Vercel link here -->
+**Live demo:(https://saas-landing-page-alpha-swart.vercel.app/)** <!-- paste your Vercel link here -->
 
 **Code review:** feedback is very welcome. See [What I would like feedback on](#what-i-would-like-feedback-on).
 
-<!-- Add two screenshots (one desktop, one mobile) into a screenshots/ folder, then remove these comment marks:
-![Desktop view](./screenshots/desktop.png)
-![Mobile view](./screenshots/mobile.png)
--->
 
 ## Tech stack
 
@@ -83,4 +79,5 @@ I used AI tools to help with parts of this code. I am going through each compone
 
 ## Author
 
-Bahawal Jahangir. GitHub: [BJ-DEVS](https://github.com/BJ-DEVS). LinkedIn: <!-- add your profile link -->
+Bahawal Jahangir. GitHub: [BJ-DEVS](https://github.com/BJ-DEVS).
+ LinkedIn: (https://www.linkedin.com/in/bahawal-jahangir-4ba3b6406/) 
