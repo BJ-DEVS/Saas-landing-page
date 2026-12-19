@@ -9,7 +9,7 @@ All content (brand name, numbers, company names, photos) is placeholder.
 **Code review:** feedback is very welcome. See [What I would like feedback on](#what-i-would-like-feedback-on).
 
 
-## Tech stack
+## Tech stacks
 
 - Next.js (App Router) and React
 - TypeScript
